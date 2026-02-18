@@ -1,0 +1,27 @@
+{
+  "strategy": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "content": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "advertising": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "social_media": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "analytics": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  }
+}

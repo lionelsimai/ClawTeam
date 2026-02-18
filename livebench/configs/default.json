@@ -1,0 +1,30 @@
+{
+  "clawteam": {
+    "simulation": {
+      "total_days": 14,
+      "iterations_per_day": 5
+    },
+    "economic": {
+      "initial_balance": 10,
+      "token_pricing": {
+        "input_per_1m": 2.5,
+        "output_per_1m": 10.0
+      },
+      "lead_value_range": [
+        0.5,
+        5
+      ],
+      "conversion_value_range": [
+        5,
+        50
+      ]
+    },
+    "task_types": [
+      "strategy",
+      "content",
+      "advertising",
+      "social_media",
+      "analytics"
+    ]
+  }
+}
